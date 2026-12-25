@@ -1,3 +1,77 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# SeedVR2 Upscaler, Older Copy for the First Video Upscaler Pro App
+
+**The 2025 SeedVR2 code used by the first SECourses Video and Image Upscaler Pro with STAR. The current app has a faster SeedVR2 with lower VRAM use.**
+
+<a href="https://www.patreon.com/posts/134405610"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Video &amp; Image Upscaler Pro: STAR &amp; SeedVR2 Movie Restoration (Legacy)"></a>
+<a href="https://furkangozukara.com/apps/video-image-upscaler-pro-star-seedvr2-movie-restoration-legacy/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=q8QCtxrVK7g"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Video & Image Upscaler Pro: STAR & SeedVR2 Movie Restoration (Legacy)](https://www.patreon.com/posts/134405610)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [numz/ComfyUI-SeedVR2_VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler)
+
+This is an older copy of [ComfyUI-SeedVR2_VideoUpscaler](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler), a project that runs ByteDance's SeedVR2 model as ComfyUI nodes and as a command line program. The first SECourses Video and Image Upscaler Pro used it next to STAR and the classic image upscalers.
+
+The repository stays online because the installers of that older app still download it.
+
+For new installs, use [SECourses Upscaler Pro](https://www.patreon.com/posts/150202809) and its [current SeedVR2 repository](https://github.com/FurkanGozukara/SeedVR2). That app also has FlashVSR+, RelayVSR, RIFE and a queue.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=q8QCtxrVK7g"><img src="https://img.youtube.com/vi/q8QCtxrVK7g/maxresdefault.jpg" width="100%" alt="STAR 4x AI Video Upscaling: 32 Frames, 15 Steps, 540p to 3840x2160 in Video Upscaler Pro"></a><br><a href="https://www.youtube.com/watch?v=q8QCtxrVK7g"><b>STAR 4x AI Video Upscaling: 32 Frames, 15 Steps, 540p to 3840x2160 in Video Upscaler Pro</b></a><br><a href="https://furkangozukara.com/videos/topaz-starlight-vs-star-vs-image-upscalers-540p-video-to-4k-side-by/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=27kdYJlOONA"><img src="https://img.youtube.com/vi/27kdYJlOONA/maxresdefault.jpg" width="100%" alt="SeedVR2 7B Sharp: The Most Faithful AI Video Upscaler for Faces, Fur and Text in 4K"></a><br><a href="https://www.youtube.com/watch?v=27kdYJlOONA"><b>SeedVR2 7B Sharp: The Most Faithful AI Video Upscaler for Faces, Fur and Text in 4K</b></a><br><a href="https://furkangozukara.com/videos/turn-blurry-low-res-video-into-sharp-4k-ai-video-upscaler-on-your-pc/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Video & Image Upscaler Pro: STAR & SeedVR2 Movie Restoration (Legacy)](https://furkangozukara.com/apps/video-image-upscaler-pro-star-seedvr2-movie-restoration-legacy/): SECourses Video and Image Upscaler Pro restores entire movies automatically with scene-based STAR and SeedVR2 upscaling plus batch image upscalers.
+- [SeedVR2 vs FlashVSR+ Video Upscaler Compared for Speed, VRAM and Quality](https://furkangozukara.com/guides/seedvr2-vs-flashvsr-video-upscaling/): SeedVR2 vs FlashVSR video upscaler compared on the same 4K job, with speed, VRAM from 8 GB, image and video strengths and the settings that matter most.
+- [Best Local Video Upscaler in 2026: A Topaz Video AI Alternative for Your PC](https://furkangozukara.com/guides/best-local-video-upscaler-topaz-alternative/): Looking for a Topaz Video AI alternative? See the best local video upscaler options for PC, which to pick for video or images, VRAM needs and installers.
+- [AI Video & Image Upscaling Tutorials: SeedVR2, FlashVSR+, RelayVSR, SUPIR](https://furkangozukara.com/playlists/video-and-image-upscalers/): Upscale blurry, low-resolution videos and photos to sharp 4K with local AI upscalers on your own GPU.
+- [Image and Video Upscaling and Restoration](https://furkangozukara.com/topics/upscaling/): SECourses Upscaler Pro (SeedVR2, FlashVSR+), SUPIR, AuraSR, CodeFormer, ResShift and video frame interpolation, with installers, comparisons and tutorials.
+
+## 🧩 Related SECourses apps and posts
+
+- **[SECourses Upscaler Pro: SeedVR2 & FlashVSR+ Video and Image Upscaler](https://www.patreon.com/posts/150202809)**: SECourses Upscaler Pro turns low-resolution videos and images into sharp 1080p, 2K and 4K results with nine AI engines in one standalone app. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-seedvr2-flashvsr-video-and-image-upscaler/))
+- **[SECourses Upscaler Pro Tutorial: FlashVSR+ & SeedVR2.5 vs Topaz AI](https://www.patreon.com/posts/151588102)**: SECourses Upscaler Pro beats Topaz AI by far in side-by-side video tests, using specialized FlashVSR+ and SeedVR2.5 on local GPUs with as little as 8 GB VRAM. ([guide](https://furkangozukara.com/apps/secourses-upscaler-pro-tutorial-flashvsr-seedvr2-5-vs-topaz-ai/))
+
+## ❓ Questions and answers
+
+**Which SeedVR2 version should I install?**
+
+The one inside [SECourses Upscaler Pro](https://www.patreon.com/posts/150202809). It is maintained and installs with one click.
+
+**Where are the installers that use this repository?**
+
+In the older [STAR and SeedVR2 upscaler post on Patreon](https://www.patreon.com/posts/134405610), for Windows, RunPod and Massed Compute.
+
+**Can SeedVR2 run on a GPU with 8 GB of VRAM?**
+
+The current Upscaler Pro supports GPUs from 8 GB. The original README below lists at least 18 GB for the code in this older copy.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # ComfyUI-SeedVR2_VideoUpscaler
 
 [![View Code](https://img.shields.io/badge/📂_View_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler)
